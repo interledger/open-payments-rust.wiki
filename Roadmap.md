@@ -20,15 +20,14 @@ We target the MVP release of the library by the end of the June 2025 and the fir
 Milestone | Status | Target Due Date
 --- | --- | ---
 Generate Rust types based on OpenAPI/JSONSchema specs | completed | 
-Add (unauthenticated) client code for interacting with WA server | WIP/review
-Add HTTP signature utils to use with authenticated clients | WIP/review
-Add authenticated client logic | TO DO | May 1 2025
-Add doc comments, tests and snippets | TO DO | Jun 15 2025
-Provide and refine README files | TO DO | Jun 20 2025
+Add (unauthenticated) client code for interacting with WA server | completed
+Add HTTP signature utils to use with authenticated clients | completed
+Add authenticated client logic | completed | May 1 2025
+Add doc comments, tests and snippets | WIP/review | Jun 15 2025
+Provide and refine README files | WIP/review | Jun 20 2025
 
 # Dependencies
-- Rust 1.81+
-- *more to be added*
+- Rust 1.43+
 
 # Release Plan
 - Open Payments Rust 1.0.0 - target release Oct 2025
