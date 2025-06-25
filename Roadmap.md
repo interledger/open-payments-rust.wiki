@@ -23,8 +23,9 @@ Generate Rust types based on OpenAPI/JSONSchema specs | completed |
 Add (unauthenticated) client code for interacting with WA server | completed
 Add HTTP signature utils to use with authenticated clients | completed
 Add authenticated client logic | completed | May 1 2025
-Add doc comments, tests and snippets | WIP/review | Jun 15 2025
-Provide and refine README files | WIP/review | Jun 20 2025
+Add doc comments, tests and snippets | completed | Jun 15 2025
+Provide and refine README files | completed | Jun 20 2025
+First release and publish on crates.io | completed | Jun 25 2025
 
 # Dependencies
 - Rust 1.43+
